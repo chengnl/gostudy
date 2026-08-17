@@ -1,0 +1,4 @@
+{
+  "name": "gostudy",
+  "install": "bash .cursor/install.sh"
+}
